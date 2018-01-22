@@ -1,0 +1,4 @@
+`lxd --version`
+`lxc list`  
+
+``
