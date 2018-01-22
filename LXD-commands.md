@@ -1,19 +1,13 @@
-```lxd --version```
-#current version of LXD
 
-```lxc list
-+--------+---------+----------------------+-----------------------------------------------+------------+-----------+
-|  NAME  |  STATE  |         IPV4         |                     IPV6                      |    TYPE    | SNAPSHOTS |
-+--------+---------+----------------------+-----------------------------------------------+------------+-----------+
-| debian | RUNNING | 10.235.224.74 (eth0) | fd42:78b4:34bd:9ebf:216:3eff:fef9:2fc3 (eth0) | PERSISTENT | 1         |
-+--------+---------+----------------------+-----------------------------------------------+------------+-----------+
- ```     #displays information about all containers and their current state
+```lxd --version```  _#current version of LXD_
 
-```lxc start container_name    # start container, use lxc list to confirm container is active
-```
-```lxc exec container_name -- /bin/bash ``` #run a shell inside your container
+```lxc list```  _#displays information about all containers and their current state_
 
-```lxc remote list```  #displays the current image servers
+```lxc start container_name``` _# start container, use lxc list to confirm container is active_
+
+```lxc exec container_name -- /bin/bash```_ #run a shell inside your container_
+
+```lxc remote list```  _#displays the current image servers_
 
 
 
